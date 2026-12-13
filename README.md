@@ -14,25 +14,28 @@ CSC-214 • B.Sc. Metallurgy & Materials Engineering
 
 Windows users can alternatively double-click `RUN_MAT_VERSE.bat` after Python is installed.
 
-## Modules
-- PhaseLab: simplified Fe-C steel-region schematic and below-eutectoid microconstituent Lever Rule estimate.
-- HeatLab: qualitative annealing/normalizing/quenching interpretation and Andrews Ms estimate.
-- CorroLab: weight-loss corrosion rate and illustrative galvanic-pair screening.
-- MicroLab: threshold-based dark-pixel area fraction with optional µm/pixel calibration.
-- Autopsy: transparent symptom-to-possible-mechanism screening and investigation suggestions.
-- EcoLab: contained, recovered and lost metal mass.
-- Material Journey: session summary and JSON download.
+## Application Modules
+• PhaseLab: Simplified Fe-C steel-region schematic and below-eutectoid microconstituent lever-rule calculator.
+• HeatLab: Qualitative annealing, normalizing, and quenching interpretation.
+• CorroLab: Weight-loss corrosion rate calculation and illustrative galvanic-pair screening.
+• MicroLab: Threshold-based dark-pixel area fraction analysis with optional µm/pixel calibration.
+• Autopsy: Transparent symptom-to-possible-mechanism screening and investigation guide.
+• EcoLab: Contained, recovered, and lost metal mass estimator.
+• Material Journey: Session summary and JSON export download.
 
-## Important scientific limitations
-This is an educational prototype, not a certified engineering tool. The Fe-C plot is schematic, not a full thermodynamic diagram. Lever Rule output is limited to microconstituent fractions below/equal to the eutectoid temperature. Heat-treatment outputs are qualitative trends. Galvanic potentials are illustrative placeholders and must be replaced by advisor-approved values for the relevant electrolyte. MicroLab thresholding is not automatic phase recognition. Failure screening is not a diagnosis. No environmental footprint is calculated without a validated dataset.
+## Important Scientific Limitations
 
-## File structure
-- `app.py`: Streamlit interface and visualization.
-- `core/engineering.py`: pure Python calculation functions.
-- `tests/test_engineering.py`: calculation and validation tests.
-- `requirements.txt`: dependencies.
-- `.streamlit/config.toml`: theme configuration.
+Note: This is an educational prototype, not a certified engineering tool.
+• The Fe-C plot is a simplified schematic diagram, and Lever Rule output is limited to microconstituent fractions below/equal to eutectoid composition.
+• HeatLab outputs represent qualitative trends rather than exact experimental values.
+• Galvanic potentials are illustrative placeholders; always verify exact values for the relevant electrolyte.
+• MicroLab thresholding is not an automatic phase identification or clinical diagnosis tool.
+• No environmental footprint is calculated without a validated dataset.
 
+## File Structure
+
+• app.py — Main Streamlit interface and visualization dashboard.
+• core/engineering.py — Pure Python engineering calculation functions.
 ## Validation
 Run: `python -m unittest discover -s tests -v`
 
