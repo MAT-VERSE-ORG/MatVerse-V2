@@ -42,4 +42,3 @@ Windows users can alternatively double-click `RUN_MAT_VERSE.bat` after Python is
 
 - `app.py` — Main Streamlit interface and visualization dashboard.
 - `core/engineering.py` — Pure Python engineering calculation functions.
--
