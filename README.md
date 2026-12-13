@@ -15,13 +15,13 @@ CSC-214 • B.Sc. Metallurgy & Materials Engineering
 Windows users can alternatively double-click `RUN_MAT_VERSE.bat` after Python is installed.
 
 ## Application Modules
-• PhaseLab: Simplified Fe-C steel-region schematic and below-eutectoid microconstituent lever-rule calculator.
-• HeatLab: Qualitative annealing, normalizing, and quenching interpretation.
-• CorroLab: Weight-loss corrosion rate calculation and illustrative galvanic-pair screening.
-• MicroLab: Threshold-based dark-pixel area fraction analysis with optional µm/pixel calibration.
-• Autopsy: Transparent symptom-to-possible-mechanism screening and investigation guide.
-• EcoLab: Contained, recovered, and lost metal mass estimator.
-• Material Journey: Session summary and JSON export download.
+• PhaseLab: Simplified Fe-C steel-region schematic and below-eutectoid microconstituent lever-rule calculator. 
+• HeatLab: Qualitative annealing, normalizing, and quenching interpretation. 
+• CorroLab: Weight-loss corrosion rate calculation and illustrative galvanic-pair screening. 
+• MicroLab: Threshold-based dark-pixel area fraction analysis with optional µm/pixel calibration. 
+• Autopsy: Transparent symptom-to-possible-mechanism screening and investigation guide. 
+• EcoLab: Contained, recovered, and lost metal mass estimator. 
+• Material Journey: Session summary and JSON export download. 
 
 ## Important Scientific Limitations
 
