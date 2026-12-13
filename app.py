@@ -52,7 +52,7 @@ def header(title, subtitle):
 
 
 AUTHORS = [["Syed Shehsawar Hussain Rizvi","Tooba Malik","Saman Fatima"],
-           ["Syed Ali Husnain Bukhari","Mehreen Irfan","Ayesha Iqbal"],
+           ["Syed Ali Husnain Bukhari","Ayesha Iqbal","Mehreen Irfan"],
            ["Muhammad Ismail Ayyan","Hassan Jamil","Amina Minahil"]]
 SUPERVISOR = "Dr.-Ing. Waseem Amin"
 
